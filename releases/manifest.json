@@ -999,6 +999,26 @@
     }
   },
   {
+    "id": "canarias",
+    "region": "canarias",
+    "name": "Canarias",
+    "version": "20261226",
+    "file": "canarias-v20261226.pkg",
+    "size": 15142411,
+    "sha256": "44156ac9dbb58ecbdd22bc1d8901168a08caacf75a80a042aa2a1c238eae6225",
+    "format": "hlv1",
+    "attribution": "\u00a9 OpenStreetMap contributors (ODbL 1.0) \u2014 built by HikingLife",
+    "minZoom": 7,
+    "maxZoom": 20,
+    "bounds": {
+      "minLat": 26.361175,
+      "minLon": -18.92352,
+      "maxLat": 30.256481,
+      "maxLon": -12.478753
+    },
+    "country": "Spain"
+  },
+  {
     "id": "cantabria",
     "region": "cantabria",
     "name": "Cantabria",
